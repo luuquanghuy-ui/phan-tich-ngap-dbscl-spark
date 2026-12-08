@@ -1,0 +1,20 @@
+{
+  "scope": "Retrospective observation analysis in Vietnam Mekong Delta",
+  "years": [2018, 2020, 2024, 2025],
+  "months": [6, 7, 8, 9, 10, 11, 12],
+  "boundary": "Government of Viet Nam/HDX, 2020, union of 13 historical provinces",
+  "grid_crs": "EPSG:6933",
+  "grid_size_m": 1000,
+  "native_pixel_size_m": 20,
+  "temporal_unit": "UTC day; OR union within native tile",
+  "minimum_daily_coverage": 0.5,
+  "minimum_cell_area_inside_aoi_m2": 100000,
+  "minimum_eligible_days_for_ranking": 10,
+  "primary_flood_area_fraction": 0.01,
+  "sensitivity_flood_area_fractions": [0.05, 0.10],
+  "policies": ["standard retains advisory flags", "strict requires advisory=0"],
+  "training_model": false,
+  "external_ground_truth": false,
+  "planned_comparisons": ["coverage and day-occurrence by year", "quality policies on common eligible cells", "top20 Jaccard with deterministic ties", "warm-cache local extraction benchmark with matching outputs"],
+  "status": "Internal analysis plan saved before full-dataset analysis; not an external preregistration"
+}

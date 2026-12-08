@@ -1,0 +1,5 @@
+{
+  "model": "forest",
+  "metric": "validation average precision",
+  "threshold": 0.15
+}

@@ -1,0 +1,21 @@
+.venv/
+data/raw/
+data/catalog/
+runtime/
+__pycache__/
+.pytest_cache/
+
+# Local data, generated artifacts and machine-specific logs
+data/
+outputs/
+**/outputs/
+*.docx
+*.zip
+*.log
+.env
+.env.*
+
+# Personal study material and planning
+/hoc_do_an_day_du/
+/hoc_spark/
+/ke_hoach/

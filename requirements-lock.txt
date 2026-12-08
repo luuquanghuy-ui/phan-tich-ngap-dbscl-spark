@@ -1,0 +1,15 @@
+rasterio==1.4.4
+shapely==2.2.0
+pyproj==3.7.2
+requests==2.33.1
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==25.0.1
+matplotlib==3.10.8
+pytest==9.2.0
+apache-sedona==1.9.1
+pyspark==4.0.1
+python-docx==1.2.0
+scipy==1.17.1
+pyogrio==0.13.0
+exactextract==0.3.0

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "tasks": 1079,
+  "daily_rows": 13124044,
+  "annual_rows": 964365,
+  "cells": 40341,
+  "complete_features": 7991946,
+  "metric_groups": 18,
+  "run_id": "20261207_225257_902495",
+  "execution": "Spark Standalone, single host"
+}
